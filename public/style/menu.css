@@ -1,0 +1,34 @@
+
+    /* Estilo para el contenedor principal */
+    .menu-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border-radius: 15px;
+        border: none;
+        background-color: #ffffff;
+    }
+
+    /* Efecto al pasar el mouse (Hover) */
+    .menu-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+    }
+
+    /* Estilo para los botones */
+    .btn-menu {
+        border-radius: 20px;
+        padding: 10px 20px;
+        font-weight: 600;
+        transition: background-color 0.3s;
+    }
+
+    /* Ajuste de iconos y títulos */
+    .card-title {
+        color: #333;
+        font-weight: bold;
+        margin-top: 15px;
+    }
+
+    /* Espaciado general */
+    .container {
+        padding-bottom: 50px;
+    }
